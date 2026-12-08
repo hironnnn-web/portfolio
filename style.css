@@ -1,0 +1,221 @@
+/* 基本設定 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+  color: #222;
+  line-height: 1.7;
+  background-color: #fff;
+}
+
+a {
+  text-decoration: none;.work-card {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  padding: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.work-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+  color: inherit;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ヘッダー */
+.header {
+  border-bottom: 1px solid #eaeaea;
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.nav a {
+  margin-left: 24px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.nav a:hover {
+  color: #000;
+}
+
+/* ヒーロー（メインビジュアル） */
+.hero {
+  padding: 90px 0;
+  text-align: center;
+  background-color: #181a1f;
+  color: #fff;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 16px;
+  letter-spacing: 0.04em;
+}
+
+.hero p {
+  color: #ccc;
+  margin-bottom: 32px;
+  font-size: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #fff;
+  color: #181a1f;
+  padding: 12px 28px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  transition: opacity 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+/* 共通セクション */
+.section {
+  padding: 72px 0;
+}
+
+.bg-gray {
+  background-color: #f7f8fa;
+}
+
+.section-title {
+  font-size: 1.6rem;
+  text-align: center;
+  margin-bottom: 36px;
+  letter-spacing: 0.06em;
+}
+
+.about-text,
+.contact-text {
+  max-width: 680px;
+  margin: 0 auto;
+  text-align: center;
+  color: #444;
+}
+
+/* 制作実績グリッド */
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.work-card {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  padding: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.work-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.work-thumb {
+  background-color: #2b2f38;
+  color: #fff;
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+.work-card h4 {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+
+.work-card p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* お問い合わせボタン */
+.contact-links {
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn-outline {
+  border: 1px solid #222;
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+
+.btn-outline:hover {
+  background-color: #222;
+  color: #fff;
+}
+
+/* フッター */
+.footer {
+  border-top: 1px solid #eaeaea;
+  padding: 24px 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+/* スマホ対応（レスポンシブ） */
+@media (max-width: 768px) {
+  .works-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero h2 {
+    font-size: 1.5rem;
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+.work-card {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  padding: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.work-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
